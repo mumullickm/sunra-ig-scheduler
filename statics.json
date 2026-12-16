@@ -1,364 +1,368 @@
 [
- {
-  "static": "r2-day01",
-  "iso": "2026-10-11T15:00:00Z"
- },
- {
-  "static": "r2-day02",
-  "iso": "2026-10-12T15:00:00Z"
- },
- {
-  "static": "r2-day03",
-  "iso": "2026-10-13T15:00:00Z"
- },
- {
-  "static": "r2-day04",
-  "iso": "2026-10-14T15:00:00Z"
- },
- {
-  "static": "r2-day05",
-  "iso": "2026-10-15T15:00:00Z"
- },
- {
-  "static": "r2-day06",
-  "iso": "2026-10-16T15:00:00Z"
- },
- {
-  "static": "r2-day07",
-  "iso": "2026-10-17T15:00:00Z"
- },
- {
-  "static": "r2-day08",
-  "iso": "2026-10-18T15:00:00Z"
- },
- {
-  "static": "r2-day09",
-  "iso": "2026-10-19T15:00:00Z"
- },
- {
-  "static": "r2-day10",
-  "iso": "2026-10-20T15:00:00Z"
- },
- {
-  "static": "r2-day11",
-  "iso": "2026-10-21T15:00:00Z"
- },
- {
-  "static": "r2-day12",
-  "iso": "2026-10-22T15:00:00Z"
- },
- {
-  "static": "r2-day13",
-  "iso": "2026-10-23T15:00:00Z"
- },
- {
-  "static": "r2-day14",
-  "iso": "2026-10-24T15:00:00Z"
- },
- {
-  "static": "r2-day15",
-  "iso": "2026-10-25T15:00:00Z"
- },
- {
-  "static": "r2-day16",
-  "iso": "2026-10-26T15:00:00Z"
- },
- {
-  "static": "legend-22-k3-red",
-  "iso": "2026-10-27T09:00:00Z"
- },
- {
-  "static": "launch-sunrise",
-  "iso": "2026-10-27T10:00:00Z"
- },
- {
-  "static": "r2-day17",
-  "iso": "2026-10-27T15:00:00Z"
- },
- {
-  "static": "legend-01-amalfi-mint",
-  "iso": "2026-10-28T04:00:00Z"
- },
- {
-  "static": "legend-02-k3-red",
-  "iso": "2026-10-28T07:30:00Z"
- },
- {
-  "static": "legend-03-f3-grey",
-  "iso": "2026-10-28T12:00:00Z"
- },
- {
-  "static": "r2-day18",
-  "iso": "2026-10-28T15:00:00Z"
- },
- {
-  "static": "r2-day19",
-  "iso": "2026-10-29T15:00:00Z"
- },
- {
-  "static": "legend-04-amalfi-cream",
-  "iso": "2026-10-30T08:30:00Z"
- },
- {
-  "static": "legend-05-f3-white",
-  "iso": "2026-10-30T12:00:00Z"
- },
- {
-  "static": "r2-day20",
-  "iso": "2026-10-30T15:00:00Z"
- },
- {
-  "static": "legend-12-k3-purple",
-  "iso": "2026-10-31T07:30:00Z"
- },
- {
-  "static": "legend-07-f3-red",
-  "iso": "2026-10-31T12:00:00Z"
- },
- {
-  "static": "r2-day21",
-  "iso": "2026-10-31T15:00:00Z"
- },
- {
-  "static": "legend-06-amalfi-mint",
-  "iso": "2026-11-01T07:30:00Z"
- },
- {
-  "static": "legend-08-f3-blue",
-  "iso": "2026-11-01T12:00:00Z"
- },
- {
-  "static": "r2-day22",
-  "iso": "2026-11-01T15:00:00Z"
- },
- {
-  "static": "legend-14-f3-black",
-  "iso": "2026-11-02T07:30:00Z"
- },
- {
-  "static": "legend-15-k3-purple",
-  "iso": "2026-11-02T12:00:00Z"
- },
- {
-  "static": "r2-day23",
-  "iso": "2026-11-02T15:00:00Z"
- },
- {
-  "static": "legend-09-sunra-street",
-  "iso": "2026-11-03T07:30:00Z"
- },
- {
-  "static": "legend-17-f3-blue",
-  "iso": "2026-11-03T12:00:00Z"
- },
- {
-  "static": "r2-day24",
-  "iso": "2026-11-03T15:00:00Z"
- },
- {
-  "static": "legend-16-k3-black",
-  "iso": "2026-11-04T07:30:00Z"
- },
- {
-  "static": "legend-11-sunra-blue",
-  "iso": "2026-11-04T12:00:00Z"
- },
- {
-  "static": "r2-day25",
-  "iso": "2026-11-04T15:00:00Z"
- },
- {
-  "static": "legend-18-k3-black",
-  "iso": "2026-11-05T07:30:00Z"
- },
- {
-  "static": "legend-19-f3-blue",
-  "iso": "2026-11-05T12:00:00Z"
- },
- {
-  "static": "r2-day26",
-  "iso": "2026-11-05T15:00:00Z"
- },
- {
-  "static": "legend-10-sunra-ctg",
-  "iso": "2026-11-06T08:30:00Z"
- },
- {
-  "static": "legend-21-k3-purple",
-  "iso": "2026-11-06T12:00:00Z"
- },
- {
-  "static": "r2-day27",
-  "iso": "2026-11-06T15:00:00Z"
- },
- {
-  "static": "legend-13-f3-white",
-  "iso": "2026-11-07T07:30:00Z"
- },
- {
-  "static": "legend-20-sunra-red",
-  "iso": "2026-11-07T12:00:00Z"
- },
- {
-  "static": "r2-day28",
-  "iso": "2026-11-07T15:00:00Z"
- },
- {
-  "static": "r2-day29",
-  "iso": "2026-11-08T15:00:00Z"
- },
- {
-  "static": "r2-day30",
-  "iso": "2026-11-09T15:00:00Z"
- },
- {
-  "static": "r2-day01",
-  "key": "rw1-r2-day01",
-  "iso": "2026-11-19T15:00:00Z"
- },
- {
-  "static": "r2-day02",
-  "key": "rw1-r2-day02",
-  "iso": "2026-11-20T15:00:00Z"
- },
- {
-  "static": "r2-day03",
-  "key": "rw1-r2-day03",
-  "iso": "2026-11-21T15:00:00Z"
- },
- {
-  "static": "r2-day04",
-  "key": "rw1-r2-day04",
-  "iso": "2026-11-22T15:00:00Z"
- },
- {
-  "static": "r2-day05",
-  "key": "rw1-r2-day05",
-  "iso": "2026-11-23T15:00:00Z"
- },
- {
-  "static": "r2-day06",
-  "key": "rw1-r2-day06",
-  "iso": "2026-11-24T15:00:00Z"
- },
- {
-  "static": "r2-day07",
-  "key": "rw1-r2-day07",
-  "iso": "2026-11-25T15:00:00Z"
- },
- {
-  "static": "r2-day08",
-  "key": "rw1-r2-day08",
-  "iso": "2026-11-26T15:00:00Z"
- },
- {
-  "static": "r2-day09",
-  "key": "rw1-r2-day09",
-  "iso": "2026-11-27T15:00:00Z"
- },
- {
-  "static": "r2-day10",
-  "key": "rw1-r2-day10",
-  "iso": "2026-11-28T15:00:00Z"
- },
- {
-  "static": "r2-day11",
-  "key": "rw1-r2-day11",
-  "iso": "2026-11-29T15:00:00Z"
- },
- {
-  "static": "r2-day12",
-  "key": "rw1-r2-day12",
-  "iso": "2026-11-30T15:00:00Z"
- },
- {
-  "static": "r2-day13",
-  "key": "rw1-r2-day13",
-  "iso": "2026-12-01T15:00:00Z"
- },
- {
-  "static": "r2-day14",
-  "key": "rw1-r2-day14",
-  "iso": "2026-12-02T15:00:00Z"
- },
- {
-  "static": "r2-day15",
-  "key": "rw1-r2-day15",
-  "iso": "2026-12-03T15:00:00Z"
- },
- {
-  "static": "r2-day16",
-  "key": "rw1-r2-day16",
-  "iso": "2026-12-04T15:00:00Z"
- },
- {
-  "static": "r2-day17",
-  "key": "rw1-r2-day17",
-  "iso": "2026-12-05T15:00:00Z"
- },
- {
-  "static": "r2-day18",
-  "key": "rw1-r2-day18",
-  "iso": "2026-12-06T15:00:00Z"
- },
- {
-  "static": "r2-day19",
-  "key": "rw1-r2-day19",
-  "iso": "2026-12-07T15:00:00Z"
- },
- {
-  "static": "r2-day20",
-  "key": "rw1-r2-day20",
-  "iso": "2026-12-08T15:00:00Z"
- },
- {
-  "static": "r2-day21",
-  "key": "rw1-r2-day21",
-  "iso": "2026-12-09T15:00:00Z"
- },
- {
-  "static": "r2-day22",
-  "key": "rw1-r2-day22",
-  "iso": "2026-12-10T15:00:00Z"
- },
- {
-  "static": "r2-day23",
-  "key": "rw1-r2-day23",
-  "iso": "2026-12-11T15:00:00Z"
- },
- {
-  "static": "r2-day24",
-  "key": "rw1-r2-day24",
-  "iso": "2026-12-12T15:00:00Z"
- },
- {
-  "static": "r2-day25",
-  "key": "rw1-r2-day25",
-  "iso": "2026-12-13T15:00:00Z"
- },
- {
-  "static": "r2-day26",
-  "key": "rw1-r2-day26",
-  "iso": "2026-12-14T15:00:00Z"
- },
- {
-  "static": "r2-day27",
-  "key": "rw1-r2-day27",
-  "iso": "2026-12-15T15:00:00Z"
- },
- {
-  "static": "r2-day28",
-  "key": "rw1-r2-day28",
-  "iso": "2026-12-16T15:00:00Z"
- },
- {
-  "static": "r2-day29",
-  "key": "rw1-r2-day29",
-  "iso": "2026-12-17T15:00:00Z"
- },
- {
-  "static": "r2-day30",
-  "key": "rw1-r2-day30",
-  "iso": "2026-12-18T15:00:00Z"
- }
+  {
+    "static": "r2-day01",
+    "iso": "2026-10-11T15:00:00Z"
+  },
+  {
+    "static": "r2-day02",
+    "iso": "2026-10-12T15:00:00Z"
+  },
+  {
+    "static": "r2-day03",
+    "iso": "2026-10-13T15:00:00Z"
+  },
+  {
+    "static": "r2-day04",
+    "iso": "2026-10-14T15:00:00Z"
+  },
+  {
+    "static": "r2-day05",
+    "iso": "2026-10-15T15:00:00Z"
+  },
+  {
+    "static": "r2-day06",
+    "iso": "2026-10-16T15:00:00Z"
+  },
+  {
+    "static": "r2-day07",
+    "iso": "2026-10-17T15:00:00Z"
+  },
+  {
+    "static": "r2-day08",
+    "iso": "2026-10-18T15:00:00Z"
+  },
+  {
+    "static": "r2-day09",
+    "iso": "2026-10-19T15:00:00Z"
+  },
+  {
+    "static": "r2-day10",
+    "iso": "2026-10-20T15:00:00Z"
+  },
+  {
+    "static": "r2-day11",
+    "iso": "2026-10-21T15:00:00Z"
+  },
+  {
+    "static": "r2-day12",
+    "iso": "2026-10-22T15:00:00Z"
+  },
+  {
+    "static": "r2-day13",
+    "iso": "2026-10-23T15:00:00Z"
+  },
+  {
+    "static": "r2-day14",
+    "iso": "2026-10-24T15:00:00Z"
+  },
+  {
+    "static": "r2-day15",
+    "iso": "2026-10-25T15:00:00Z"
+  },
+  {
+    "static": "r2-day16",
+    "iso": "2026-10-26T15:00:00Z"
+  },
+  {
+    "static": "legend-22-k3-red",
+    "iso": "2026-10-27T09:00:00Z"
+  },
+  {
+    "static": "launch-sunrise",
+    "iso": "2026-10-27T10:00:00Z"
+  },
+  {
+    "static": "r2-day17",
+    "iso": "2026-10-27T15:00:00Z"
+  },
+  {
+    "static": "legend-01-amalfi-mint",
+    "iso": "2026-10-28T04:00:00Z"
+  },
+  {
+    "static": "legend-02-k3-red",
+    "iso": "2026-10-28T07:30:00Z"
+  },
+  {
+    "static": "legend-03-f3-grey",
+    "iso": "2026-10-28T12:00:00Z"
+  },
+  {
+    "static": "r2-day18",
+    "iso": "2026-10-28T15:00:00Z"
+  },
+  {
+    "static": "r2-day19",
+    "iso": "2026-10-29T15:00:00Z"
+  },
+  {
+    "static": "legend-04-amalfi-cream",
+    "iso": "2026-10-30T08:30:00Z"
+  },
+  {
+    "static": "legend-05-f3-white",
+    "iso": "2026-10-30T12:00:00Z"
+  },
+  {
+    "static": "r2-day20",
+    "iso": "2026-10-30T15:00:00Z"
+  },
+  {
+    "static": "legend-12-k3-purple",
+    "iso": "2026-10-31T07:30:00Z"
+  },
+  {
+    "static": "legend-07-f3-red",
+    "iso": "2026-10-31T12:00:00Z"
+  },
+  {
+    "static": "r2-day21",
+    "iso": "2026-10-31T15:00:00Z"
+  },
+  {
+    "static": "legend-06-amalfi-mint",
+    "iso": "2026-11-01T07:30:00Z"
+  },
+  {
+    "static": "legend-08-f3-blue",
+    "iso": "2026-11-01T12:00:00Z"
+  },
+  {
+    "static": "r2-day22",
+    "iso": "2026-11-01T15:00:00Z"
+  },
+  {
+    "static": "legend-14-f3-black",
+    "iso": "2026-11-02T07:30:00Z"
+  },
+  {
+    "static": "legend-15-k3-purple",
+    "iso": "2026-11-02T12:00:00Z"
+  },
+  {
+    "static": "r2-day23",
+    "iso": "2026-11-02T15:00:00Z"
+  },
+  {
+    "static": "legend-09-sunra-street",
+    "iso": "2026-11-03T07:30:00Z"
+  },
+  {
+    "static": "legend-17-f3-blue",
+    "iso": "2026-11-03T12:00:00Z"
+  },
+  {
+    "static": "r2-day24",
+    "iso": "2026-11-03T15:00:00Z"
+  },
+  {
+    "static": "legend-16-k3-black",
+    "iso": "2026-11-04T07:30:00Z"
+  },
+  {
+    "static": "legend-11-sunra-blue",
+    "iso": "2026-11-04T12:00:00Z"
+  },
+  {
+    "static": "r2-day25",
+    "iso": "2026-11-04T15:00:00Z"
+  },
+  {
+    "static": "legend-18-k3-black",
+    "iso": "2026-11-05T07:30:00Z"
+  },
+  {
+    "static": "legend-19-f3-blue",
+    "iso": "2026-11-05T12:00:00Z"
+  },
+  {
+    "static": "r2-day26",
+    "iso": "2026-11-05T15:00:00Z"
+  },
+  {
+    "static": "legend-10-sunra-ctg",
+    "iso": "2026-11-06T08:30:00Z"
+  },
+  {
+    "static": "legend-21-k3-purple",
+    "iso": "2026-11-06T12:00:00Z"
+  },
+  {
+    "static": "r2-day27",
+    "iso": "2026-11-06T15:00:00Z"
+  },
+  {
+    "static": "legend-13-f3-white",
+    "iso": "2026-11-07T07:30:00Z"
+  },
+  {
+    "static": "legend-20-sunra-red",
+    "iso": "2026-11-07T12:00:00Z"
+  },
+  {
+    "static": "r2-day28",
+    "iso": "2026-11-07T15:00:00Z"
+  },
+  {
+    "static": "r2-day29",
+    "iso": "2026-11-08T15:00:00Z"
+  },
+  {
+    "static": "r2-day30",
+    "iso": "2026-11-09T15:00:00Z"
+  },
+  {
+    "static": "r2-day01",
+    "key": "rw1-r2-day01",
+    "iso": "2026-11-19T15:00:00Z"
+  },
+  {
+    "static": "r2-day02",
+    "key": "rw1-r2-day02",
+    "iso": "2026-11-20T15:00:00Z"
+  },
+  {
+    "static": "r2-day03",
+    "key": "rw1-r2-day03",
+    "iso": "2026-11-21T15:00:00Z"
+  },
+  {
+    "static": "r2-day04",
+    "key": "rw1-r2-day04",
+    "iso": "2026-11-22T15:00:00Z"
+  },
+  {
+    "static": "r2-day05",
+    "key": "rw1-r2-day05",
+    "iso": "2026-11-23T15:00:00Z"
+  },
+  {
+    "static": "r2-day06",
+    "key": "rw1-r2-day06",
+    "iso": "2026-11-24T15:00:00Z"
+  },
+  {
+    "static": "r2-day07",
+    "key": "rw1-r2-day07",
+    "iso": "2026-11-25T15:00:00Z"
+  },
+  {
+    "static": "r2-day08",
+    "key": "rw1-r2-day08",
+    "iso": "2026-11-26T15:00:00Z"
+  },
+  {
+    "static": "r2-day09",
+    "key": "rw1-r2-day09",
+    "iso": "2026-11-27T15:00:00Z"
+  },
+  {
+    "static": "r2-day10",
+    "key": "rw1-r2-day10",
+    "iso": "2026-11-28T15:00:00Z"
+  },
+  {
+    "static": "r2-day11",
+    "key": "rw1-r2-day11",
+    "iso": "2026-11-29T15:00:00Z"
+  },
+  {
+    "static": "r2-day12",
+    "key": "rw1-r2-day12",
+    "iso": "2026-11-30T15:00:00Z"
+  },
+  {
+    "static": "r2-day13",
+    "key": "rw1-r2-day13",
+    "iso": "2026-12-01T15:00:00Z"
+  },
+  {
+    "static": "r2-day14",
+    "key": "rw1-r2-day14",
+    "iso": "2026-12-02T15:00:00Z"
+  },
+  {
+    "static": "r2-day15",
+    "key": "rw1-r2-day15",
+    "iso": "2026-12-03T15:00:00Z"
+  },
+  {
+    "static": "r2-day16",
+    "key": "rw1-r2-day16",
+    "iso": "2026-12-04T15:00:00Z"
+  },
+  {
+    "static": "r2-day17",
+    "key": "rw1-r2-day17",
+    "iso": "2026-12-05T15:00:00Z"
+  },
+  {
+    "static": "r2-day18",
+    "key": "rw1-r2-day18",
+    "iso": "2026-12-06T15:00:00Z"
+  },
+  {
+    "static": "r2-day19",
+    "key": "rw1-r2-day19",
+    "iso": "2026-12-07T15:00:00Z"
+  },
+  {
+    "static": "r2-day20",
+    "key": "rw1-r2-day20",
+    "iso": "2026-12-08T15:00:00Z"
+  },
+  {
+    "static": "r2-day21",
+    "key": "rw1-r2-day21",
+    "iso": "2026-12-09T15:00:00Z"
+  },
+  {
+    "static": "r2-day22",
+    "key": "rw1-r2-day22",
+    "iso": "2026-12-10T15:00:00Z"
+  },
+  {
+    "static": "r2-day23",
+    "key": "rw1-r2-day23",
+    "iso": "2026-12-11T15:00:00Z"
+  },
+  {
+    "static": "r2-day24",
+    "key": "rw1-r2-day24",
+    "iso": "2026-12-12T15:00:00Z"
+  },
+  {
+    "static": "r2-day25",
+    "key": "rw1-r2-day25",
+    "iso": "2026-12-13T15:00:00Z"
+  },
+  {
+    "static": "r2-day26",
+    "key": "rw1-r2-day26",
+    "iso": "2026-12-14T15:00:00Z"
+  },
+  {
+    "static": "r2-day27",
+    "key": "rw1-r2-day27",
+    "iso": "2026-12-15T15:00:00Z"
+  },
+  {
+    "static": "r2-day28",
+    "key": "rw1-r2-day28",
+    "iso": "2026-12-16T15:00:00Z"
+  },
+  {
+    "static": "r2-day29",
+    "key": "rw1-r2-day29",
+    "iso": "2026-12-17T15:00:00Z"
+  },
+  {
+    "static": "r2-day30",
+    "key": "rw1-r2-day30",
+    "iso": "2026-12-18T15:00:00Z"
+  },
+  {
+    "static": "victory-day-2026",
+    "iso": "2026-12-16T06:48:00Z"
+  }
 ]
